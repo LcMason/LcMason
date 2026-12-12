@@ -3,7 +3,7 @@
 <img align="left" width="450" atl="mcgillshakore's Github Stats" src="http://github-readme-stats-2-sigma.vercel.app/api?username=mcgillshakore&show_icons=true&hide_border=true" />
 -->
 ## MPA | Business & Technology Solutions | Software Engineering | Data Analytics | AI-Assisted Development.
-💻  I'm currently exploring new languages in the programming world. 💻
+
 ### About ME:
  I'm a business and technology professional with a background in SaaS, software engineering, data analytics, and business operations. I'm passionate about leveraging technology to solve real-world problems, improve operational efficiency, and support data-driven decision-making.
  ### Current Focus:
