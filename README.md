@@ -29,6 +29,13 @@
 
 **Tools & Platforms:** Git, GitHub, REST APIs, Salesforce, ChatGPT
 
+### Fun Facts:
+I enjoy the outdoors and am a former Division I collegiate athlete.
+
+### Connect With Me:
+- **[LinkedIn](https://www.linkedin.com/in/lionel-mason-mpa/)**
+- **[Professional Portfolio](https://lcmason.github.io/responsive-portfolio-website/)**
+
 <!--
 **LcMason/LcMason** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
