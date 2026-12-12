@@ -20,15 +20,14 @@
 - Climate and weather intelligence 
 
 ### 🧰 Technology Stack:
-<div>
-Languages: Python, JavaScript, TypeScript, SQL, Ruby, HTML, CSS
 
-Frameworks & Libraries: Django, React, Next.js, Node.js, Ruby on Rails, Bootstrap, Tailwind CSS
+**Languages:** Python, JavaScript, TypeScript, SQL, Ruby, HTML, CSS
 
-Data & Analytics: PostgreSQL, Power BI, Microsoft Excel
+**Frameworks & Libraries:** Django, React, Next.js, Node.js, Ruby on Rails, Bootstrap, Tailwind CSS
 
-Tools & Platforms: Git, GitHub, REST APIs, Salesforce, ChatGPT
-</div>
+**Data & Analytics:** PostgreSQL, Power BI, Microsoft Excel
+
+**Tools & Platforms:** Git, GitHub, REST APIs, Salesforce, ChatGPT
 
 <!--
 **LcMason/LcMason** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
