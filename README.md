@@ -4,10 +4,20 @@
 -->
 ## MPA | Business & Technology Solutions | Software Engineering | Data Analytics | AI-Assisted Development.
 💻  I'm currently exploring new languages in the programming world. 💻
-### Goals:
- Make dynamic websites and applications that solve real world problems.
- ### Fun Facts:
- I love the outdoors and was a Division I Collegiate athlete. 
+### About ME:
+ I'm a business and technology professional with a background in SaaS, software engineering, data analytics, and business operations. I'm passionate about leveraging technology to solve real-world problems, improve operational efficiency, and support data-driven decision-making.
+ ### Current Focus:
+- Full-stack application development
+
+- AI-assisted solution development
+
+- Data analytics and visualization
+
+- API integrations and relational databases
+
+- Business process improvement
+
+- Climate and weather intelligence 
 
 ### 🧰 Technology Stack:
 <div>
